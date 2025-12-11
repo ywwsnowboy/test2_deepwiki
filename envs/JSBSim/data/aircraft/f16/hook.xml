@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<system name="hook">
+  <property value="0">systems/hook/dummy_prop</property>
+</system>
